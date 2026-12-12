@@ -1,4 +1,4 @@
-Assignment 8 — Foundry Development, Testing and Deployment
+Assignment 8: Foundry Development, Testing and Deployment
 
 Is assignment mein humne `FoundryDemo` naam ka ek simple smart contract banaya hai, jismein ek `number` variable store hota hai. Is contract mein `setNumber()` function ke zariye number update kar sakte hain, lekin ye permission sirf contract owner ko di gayi hai. `getNumber()` function se hum current number read kar sakte hain. Jab number update hota hai to `NumberUpdated` event emit hota hai, jo purani aur nayi value show karta hai.
 
