@@ -1,0 +1,1 @@
+{"id":"d039027f3dcd758e","source_id_to_path":{"0":"script/DeployClassToken.s.sol","1":"src/ClassToken.sol","2":"test/ClassToken.t.sol"},"language":"Solidity","source_edits":{"2":[{"start":548,"end":564,"len":202},{"start":2967,"end":2967,"len":1001}]}}
